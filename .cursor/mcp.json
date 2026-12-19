@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "simpleoutcome": {
+      "url": "https://simpleoutcome.dev/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:SIMPLEOUTCOME_API_KEY}"
+      }
+    },
+    "simpleoutcome-todo": {
+      "url": "https://simpleoutcome.dev/api/mcp/todo",
+      "headers": {
+        "Authorization": "Bearer ${env:SIMPLEOUTCOME_API_KEY}"
+      }
+    },
+    "simpleoutcome-fp": {
+      "url": "https://simpleoutcome.dev/api/mcp/fp",
+      "headers": {
+        "Authorization": "Bearer ${env:SIMPLEOUTCOME_API_KEY}"
+      }
+    },
+    "simpleoutcome-trip": {
+      "url": "https://simpleoutcome.dev/api/mcp/trip",
+      "headers": {
+        "Authorization": "Bearer ${env:SIMPLEOUTCOME_API_KEY}"
+      }
+    },
+    "simpleoutcome-book": {
+      "url": "https://simpleoutcome.dev/api/mcp/book",
+      "headers": {
+        "Authorization": "Bearer ${env:SIMPLEOUTCOME_API_KEY}"
+      }
+    }
+  }
+}
